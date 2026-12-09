@@ -1,44 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="146" viewBox="0 0 480 146" role="img" aria-labelledby="title">
-  <title id="title">Sakthivel E. · AI Engineer</title>
-  <defs>
-    <radialGradient id="light">
-      <stop stop-color="#54b9a6" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#54b9a6" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="panel"><rect x="1" y="1" width="478" height="144" rx="16"/></clipPath>
-    <clipPath id="name"><rect class="name-window" x="27" y="56" width="264" height="53"/></clipPath>
-    <clipPath id="role"><rect class="role-window" x="27" y="56" width="0" height="53"/></clipPath>
-  </defs>
-  <style>
-    .panel { fill:#f6f9f8; stroke:#dce7e3 }
-    .eyebrow { fill:#346159; font:650 12px system-ui,sans-serif; letter-spacing:1.7px }
-    .type { fill:#10241f; font:650 37px ui-monospace,"Cascadia Code",Consolas,monospace }
-    .name-window { animation:name 10s linear -1.3s infinite }
-    .role-window { animation:role 10s linear -1.3s infinite }
-    .light { animation:drift 11s ease-in-out infinite alternate }
-    @keyframes name {
-      0% { width:0px; animation-timing-function:steps(12,end) }
-      12% { width:264px }
-      40% { width:264px; animation-timing-function:steps(12,end) }
-      48%,100% { width:0px }
-    }
-    @keyframes role {
-      0%,50% { width:0px; animation-timing-function:steps(11,end) }
-      61% { width:242px }
-      90% { width:242px; animation-timing-function:steps(11,end) }
-      98%,100% { width:0px }
-    }
-    @keyframes drift { from { transform:translateX(-82px) } to { transform:translateX(112px) } }
-    @media (prefers-color-scheme:dark) {
-      .panel { fill:#101917; stroke:#263a35 }
-      .eyebrow { fill:#a3d7cb }
-      .type { fill:#ecf6f3 }
-    }
-    @media (prefers-reduced-motion:reduce) { .name-window,.role-window,.light { animation:none } }
-  </style>
-  <rect class="panel" x="1" y="1" width="478" height="144" rx="16"/>
-  <g clip-path="url(#panel)"><ellipse class="light" cx="210" cy="71" rx="265" ry="120" fill="url(#light)"/></g>
-  <text class="eyebrow" x="28" y="41">SAKTHIVEL E. / AI ENGINEER</text>
-  <text class="type" clip-path="url(#name)" x="27" y="96" textLength="264" lengthAdjust="spacingAndGlyphs">Sakthivel E.</text>
-  <text class="type" clip-path="url(#role)" x="27" y="96" textLength="242" lengthAdjust="spacingAndGlyphs">AI Engineer</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-labelledby="title">
+<title id="title">Sakthivel E. · AI Engineer · Agentic AI and Developer Tools</title>
+<defs>
+  <linearGradient id="ink" x2="100%" y2="100%"><stop stop-color="#10171c"/><stop offset="1" stop-color="#0c1d22"/></linearGradient>
+  <radialGradient id="bloom"><stop stop-color="#4bdac2" stop-opacity=".29"/><stop offset="1" stop-color="#4bdac2" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="838" height="246" rx="19"/></clipPath>
+  <clipPath id="name"><rect class="name-window" x="42" y="82" width="456" height="89"/></clipPath>
+  <clipPath id="role"><rect class="role-window" x="42" y="82" width="0" height="89"/></clipPath>
+</defs>
+<style>
+  .label { fill:#8ee3d3; font:660 17px system-ui,sans-serif; letter-spacing:3px }
+  .type { fill:#f0f7f6; font:650 64px ui-monospace,"Cascadia Code",Consolas,monospace }
+  .sub { fill:#abbebe; font:500 23px system-ui,sans-serif }
+  .name-window { animation:name 10s linear -1.3s infinite }
+  .role-window { animation:role 10s linear -1.3s infinite }
+  .glow { animation:float 11s ease-in-out infinite alternate }
+  .contours { animation:float 14s ease-in-out -5s infinite alternate }
+  @keyframes name {
+    0% { width:0px; animation-timing-function:steps(12,end) }
+    12% { width:456px }
+    40% { width:456px; animation-timing-function:steps(12,end) }
+    48%,100% { width:0px }
+  }
+  @keyframes role {
+    0%,50% { width:0px; animation-timing-function:steps(11,end) }
+    61% { width:418px }
+    90% { width:418px; animation-timing-function:steps(11,end) }
+    98%,100% { width:0px }
+  }
+  @keyframes float { from { transform:translate(-32px,12px) } to { transform:translate(40px,-17px) } }
+  @media (prefers-reduced-motion:reduce) { .name-window,.role-window,.glow,.contours { animation:none } }
+</style>
+<g clip-path="url(#frame)">
+  <rect width="840" height="248" fill="url(#ink)"/>
+  <ellipse class="glow" cx="670" cy="105" rx="395" ry="215" fill="url(#bloom)"/>
+  <g class="contours">
+    <g transform="translate(783 123) rotate(-34)" fill="none" stroke="#8ee3d3">
+      <ellipse rx="174" ry="97" opacity=".27"/>
+      <ellipse rx="198" ry="121" opacity=".19"/>
+      <ellipse rx="222" ry="145" opacity=".12"/>
+    </g>
+  </g>
+</g>
+<rect x="1" y="1" width="838" height="246" rx="19" fill="none" stroke="#365158"/>
+<path d="M44 59H69" stroke="#8ee3d3" stroke-width="2" stroke-linecap="round"/>
+<text class="label" x="82" y="65">AI ENGINEER</text>
+<text class="type" clip-path="url(#name)" x="42" y="150" textLength="456" lengthAdjust="spacingAndGlyphs">Sakthivel E.</text>
+<text class="type" clip-path="url(#role)" x="42" y="150" textLength="418" lengthAdjust="spacingAndGlyphs">AI Engineer</text>
+<text class="sub" x="44" y="198">Agentic AI &amp; Developer Tools</text>
 </svg>
