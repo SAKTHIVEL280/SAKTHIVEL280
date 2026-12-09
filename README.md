@@ -1,6 +1,6 @@
-<h1><img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/e56f8d945bd21ad8b53b94e6b5e7a4eae652b284/profile-motion.svg" width="400" alt="Sakthivel E."></h1>
+<h1><img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/11b0dda2484c365945745bca61c5fbd865b2b4a5/profile-motion.svg" width="480" alt="Sakthivel E. · AI Engineer"></h1>
 
-**AI Engineer | Agentic AI & Developer Tools**
+**Agentic AI & Developer Tools**
 
 I build the system around the prompt.
 
@@ -17,7 +17,7 @@ Currently interning at CGI, Bengaluru, and finishing my B.E. in CSE (AI & ML).
 ## Selected work
 
 - **[Skein](https://github.com/SAKTHIVEL280/skein):** A Gecko browser that lets an AI agent customize its interface. Changes are validated before they go live and can be rolled back. Linux pre-alpha.
-- **[Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher):** A Kotlin and Jetpack Compose launcher with rolling clocks, motion wallpapers, and adjustable transitions. [v1.9.4](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4)
+- **[Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher):** A Kotlin and Jetpack Compose launcher with rolling clocks, motion wallpapers, and adjustable transitions. [v1.9.4](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4) · [1,200+ APK downloads on GitHub](https://github.com/SAKTHIVEL280/zpic-launcher/releases)
 - **[Redactify](https://github.com/SAKTHIVEL280/redactify-v2):** In-browser document redaction using OCR and checksum-based detection. [Try it](https://redactify.daeq.in/) · [Engine tests](https://github.com/SAKTHIVEL280/redactify-v2/blob/master/tests/engine.test.js)
 
 ## Project screenshots
