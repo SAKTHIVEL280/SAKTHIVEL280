@@ -1,54 +1,41 @@
 <h1 align="center">Sakthivel E.</h1>
-
-<p align="center"><strong>Applied AI, privacy-first software, and tools for developers.</strong></p>
-
+<p align="center"><strong>Applied AI Engineer</strong></p>
+<h3 align="center">I give AI a job and interfaces a pulse.</h3>
 <p align="center">
   <a href="https://sakthivel.daeq.in/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://daeq.in/">Daeq</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/sakthivel-e/">LinkedIn</a>
 </p>
 
-Final-year CSE (AI & ML) student at K.S. Rangasamy College of Technology and intern at CGI in Bengaluru. I’m interested in what happens after a demo works: what breaks, what leaves the device, and what a user can undo.
+## In motion
 
-## Selected work
+[![Animated Zpic Launcher v1.9.4 showcase with home, smart groups, and wallpaper screens](./zpic-showcase.gif)](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4)
 
-### 01 · [Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher)
-**Android · Kotlin · Jetpack Compose**
+### [Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher) · [v1.9.4](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4)
 
-An open-source Android launcher with Material You colors, configurable gestures, and widgets that fit the home screen. When a user asked for a way to hide app shortcuts from search, I added a toggle and shipped it in [v1.8.1](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.8.1).
+I built an Android launcher that makes everyday gestures feel deliberate. Clocks roll like an odometer or flip like a split-flap display. Wallpapers bloom on unlock, then settle. Widgets pick up the wallpaper’s colors. You can tune the speed, bounce, and haptics, or dial the motion back entirely.
 
-[Download](https://github.com/SAKTHIVEL280/zpic-launcher/releases) · [See the user request](https://github.com/SAKTHIVEL280/zpic-launcher/issues/11) · [Browse screenshots](https://github.com/SAKTHIVEL280/zpic-launcher/tree/main/docs/screenshots)
+**Kotlin · Jetpack Compose · Material 3 Expressive**  
+[Download v1.9.4](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4) · [Browse the code](https://github.com/SAKTHIVEL280/zpic-launcher)
 
-### 02 · [Redactify](https://github.com/SAKTHIVEL280/redactify-v2)
-**Document privacy · WebAssembly · Browser-based OCR**
+## More things I’ve built
 
-A document-redaction tool that processes files in the browser. It combines local OCR with pattern and checksum checks to flag sensitive text for review before export. The design goal is to let people redact a document without uploading it first.
-
-[Try it](https://redactify.daeq.in/) · [Read the engine tests](https://github.com/SAKTHIVEL280/redactify-v2/blob/master/tests/engine.test.js) · [See CI runs](https://github.com/SAKTHIVEL280/redactify-v2/actions)
-
-### 03 · [Skein](https://github.com/SAKTHIVEL280/skein)
-**Gecko · Desktop browser · Validated customization**
-
-An experimental browser that lets your own coding agent edit its interface through a folder of plain files. Skein validates the changes before applying them, saves a snapshot, and gives you a way back if you don’t like the result. It doesn’t sandbox the agent itself.
-
-[See the before and after](https://github.com/SAKTHIVEL280/skein#readme) · [Read the safe setup guide](https://github.com/SAKTHIVEL280/skein/blob/main/docs/hardened-agent-setup.md)
-
-*Pre-alpha. Built and tested on Linux; Windows and macOS are not yet tested.*
-
-## Developer tools
-
-| Project | What it helps you do |
+| Project | The idea |
 | :-- | :-- |
-| [Groundwork](https://github.com/SAKTHIVEL280/groundwork) | Plan a project before coding and export the brief as Markdown or JSON. |
-| [pr-size-coach](https://github.com/SAKTHIVEL280/pr-size-coach) | Break oversized pull requests into reviewable pieces, with or without an LLM key. |
-| [gitblame.ai](https://github.com/SAKTHIVEL280/GitBlame) | Investigate why a line changed using commit history and pull request context. |
+| [Skein](https://github.com/SAKTHIVEL280/skein) | Tell your own AI agent how you want your browser to look. Skein validates the interface changes, applies them live, and lets you roll them back. Linux pre-alpha. |
+| [Redactify](https://github.com/SAKTHIVEL280/redactify-v2) | Turn scanned documents into reviewable redactions with in-browser OCR and pattern and checksum checks. [Try it](https://redactify.daeq.in/) · [Tests and CI](https://github.com/SAKTHIVEL280/redactify-v2/actions) |
+| [gitblame.ai](https://github.com/SAKTHIVEL280/GitBlame) | Go beyond who changed a line: use commits and PR context to understand why. |
+| [pr-size-coach](https://github.com/SAKTHIVEL280/pr-size-coach) | A GitHub Action that suggests smaller, reviewable PRs, even without an LLM key. |
+| [Groundwork](https://github.com/SAKTHIVEL280/groundwork) | Turn a rough idea into a project brief before the first line of code. |
 
 <details>
 <summary>More experiments</summary>
 
 - [Wallhue](https://github.com/SAKTHIVEL280/wallhue): Material You wallpaper colors for Google apps on Samsung One UI.
-- [Watch Instead](https://github.com/SAKTHIVEL280/watch-instead): An Android app that interrupts doomscrolling with a video you saved.
-- [Qwic Wallpaper](https://github.com/SAKTHIVEL280/qwicwallpaper): A Windows tray app for cycling wallpapers from the keyboard.
-- [VoiceSOP](https://github.com/SAKTHIVEL280/VoiceSOP): An experiment in turning spoken walkthroughs into structured procedures.
+- [Watch Instead](https://github.com/SAKTHIVEL280/watch-instead): Interrupt doomscrolling with a video you saved.
+- [Qwic Wallpaper](https://github.com/SAKTHIVEL280/qwicwallpaper): A keyboard-driven wallpaper switcher for Windows.
+- [VoiceSOP](https://github.com/SAKTHIVEL280/VoiceSOP): Turn a spoken walkthrough into a structured procedure.
 
 </details>
+
+Currently interning at **CGI, Bengaluru** and finishing my **B.E. in Computer Science and Engineering (AI & ML)** at K.S. Rangasamy College of Technology.
