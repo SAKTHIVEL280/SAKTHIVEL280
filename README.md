@@ -1,4 +1,4 @@
-<h1><img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/11b0dda2484c365945745bca61c5fbd865b2b4a5/profile-motion.svg" width="480" alt="Sakthivel E. · AI Engineer"></h1>
+<h1><img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/817ccad7a110078fbef26fd5bf9850aef5bee824/profile-motion.svg" width="480" alt="Sakthivel E. · AI Engineer"></h1>
 
 **Agentic AI & Developer Tools**
 
