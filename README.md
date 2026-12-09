@@ -1,270 +1,54 @@
-<div align="center">
+<h1 align="center">Sakthivel E.</h1>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&lines=Sakthivel+E.;I+build+with+AI.+Not+through+it.">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1200&color=000000&center=true&vCenter=true&width=700&lines=Sakthivel+E.;I+build+with+AI.+Not+through+it." />
-</picture>
+<p align="center"><strong>Applied AI, privacy-first software, and tools for developers.</strong></p>
 
-<br/>
+<p align="center">
+  <a href="https://sakthivel.daeq.in/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://daeq.in/">Daeq</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sakthivel-e/">LinkedIn</a>
+</p>
 
-`B.E. CSE (AIML)` &nbsp;·&nbsp; `K.S. Rangasamy College of Technology` &nbsp;·&nbsp; `2023 – 2027`
+Final-year CSE (AI & ML) student at K.S. Rangasamy College of Technology and intern at CGI in Bengaluru. I’m interested in what happens after a demo works: what breaks, what leaves the device, and what a user can undo.
 
-**Now at [CGI](https://www.cgi.com) · Bengaluru**
+## Selected work
 
-<br/>
+### 01 · [Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher)
+**Android · Kotlin · Jetpack Compose**
 
-[![Portfolio](https://img.shields.io/badge/sakthivel.daeq.in-%23000000.svg?style=for-the-badge&logoColor=white)](https://sakthivel.daeq.in)
-[![daeq](https://img.shields.io/badge/daeq.in-%23111827.svg?style=for-the-badge&logoColor=white)](https://daeq.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sakthivel-e)
-[![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sakthivel.hsr06@gmail.com)
+An open-source Android launcher with Material You colors, configurable gestures, and widgets that fit the home screen. When a user asked for a way to hide app shortcuts from search, I added a toggle and shipped it in [v1.8.1](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.8.1).
 
-</div>
+[Download](https://github.com/SAKTHIVEL280/zpic-launcher/releases) · [See the user request](https://github.com/SAKTHIVEL280/zpic-launcher/issues/11) · [Browse screenshots](https://github.com/SAKTHIVEL280/zpic-launcher/tree/main/docs/screenshots)
 
----
+### 02 · [Redactify](https://github.com/SAKTHIVEL280/redactify-v2)
+**Document privacy · WebAssembly · Browser-based OCR**
 
-<div align="center">
+A document-redaction tool that processes files in the browser. It combines local OCR with pattern and checksum checks to flag sensitive text for review before export. The design goal is to let people redact a document without uploading it first.
 
-```
-plan  →  build  →  test  →  harden  →  test  →  ship
-```
+[Try it](https://redactify.daeq.in/) · [Read the engine tests](https://github.com/SAKTHIVEL280/redactify-v2/blob/master/tests/engine.test.js) · [See CI runs](https://github.com/SAKTHIVEL280/redactify-v2/actions)
 
-</div>
+### 03 · [Skein](https://github.com/SAKTHIVEL280/skein)
+**Gecko · Desktop browser · Validated customization**
 
----
+An experimental browser that lets your own coding agent edit its interface through a folder of plain files. Skein validates the changes before applying them, saves a snapshot, and gives you a way back if you don’t like the result. It doesn’t sandbox the agent itself.
 
-## How I build
+[See the before and after](https://github.com/SAKTHIVEL280/skein#readme) · [Read the safe setup guide](https://github.com/SAKTHIVEL280/skein/blob/main/docs/hardened-agent-setup.md)
 
-Most people vibe-code a product in a few hours and push it live.
-I don't.
+*Pre-alpha. Built and tested on Linux; Windows and macOS are not yet tested.*
 
-Before a single line generates, there's a plan — architecture, data flow, edge cases. Then it builds. Then it gets tested hard: security, performance, user experience, failure states. Prompts get rewritten. The flow gets tightened. Then it gets tested again. Only then does it ship.
+## Developer tools
 
-AI doesn't hallucinate in my workflows because I don't give it room to. Every output gets challenged, every component gets reviewed, every user path gets walked. The result isn't just a working product — it's a clean one.
+| Project | What it helps you do |
+| :-- | :-- |
+| [Groundwork](https://github.com/SAKTHIVEL280/groundwork) | Plan a project before coding and export the brief as Markdown or JSON. |
+| [pr-size-coach](https://github.com/SAKTHIVEL280/pr-size-coach) | Break oversized pull requests into reviewable pieces, with or without an LLM key. |
+| [gitblame.ai](https://github.com/SAKTHIVEL280/GitBlame) | Investigate why a line changed using commit history and pull request context. |
 
----
+<details>
+<summary>More experiments</summary>
 
-## Live work
+- [Wallhue](https://github.com/SAKTHIVEL280/wallhue): Material You wallpaper colors for Google apps on Samsung One UI.
+- [Watch Instead](https://github.com/SAKTHIVEL280/watch-instead): An Android app that interrupts doomscrolling with a video you saved.
+- [Qwic Wallpaper](https://github.com/SAKTHIVEL280/qwicwallpaper): A Windows tray app for cycling wallpapers from the keyboard.
+- [VoiceSOP](https://github.com/SAKTHIVEL280/VoiceSOP): An experiment in turning spoken walkthroughs into structured procedures.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Groundwork](https://groundwork.daeq.in)
-`Next.js` `React`
-
-Developer planning tool. Structure your architecture, clarify your stack, and choose the right template — before writing a single line of code. Supports SaaS, mobile, CLI, API, portfolio, and OSS.
-
-</td>
-<td width="50%" valign="top">
-
-### [Redactify](https://github.com/SAKTHIVEL280/redactify-v2)
-`JavaScript` `WebAssembly` `PII detection`
-
-Zero-knowledge document redaction. PII detection and masking run 100% in the browser, so documents never leave the device. 158 passing tests, DPDP / GDPR / HIPAA-aware.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [VoiceSOP](https://voice-sop.vercel.app) · [code](https://github.com/SAKTHIVEL280/VoiceSOP)
-`Next.js` `Gemini 2.0` `Supabase` `Razorpay`
-
-B2B SaaS — voice in, Standard Operating Procedure out. Real-time transcription via Browser Speech API, intelligent formatting via Gemini Flash. Payments live.
-
-</td>
-<td width="50%" valign="top">
-
-### [MyLuQ](https://github.com/SAKTHIVEL280) `in progress`
-`Tauri` `Rust` `JavaScript`
-
-Lightweight desktop browser. Cinematic "liquid glass" UI. Near-native performance, low memory footprint — everything Electron isn't.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [daeq.in](https://daeq.in)
-`Next.js` `Vercel`
-
-AI-native freelancing studio. Websites, automation, ML — delivered in 7 days. Built the same way I build everything else: with discipline, not shortcuts.
-
-</td>
-<td width="50%" valign="top">
-
-### Crop Disease Prediction
-`Python` `YOLO` `DeepLabV3+`
-
-Drone-enabled AI model for real-time agricultural disease detection. Built and validated at Bhumi Hackathon.
-
-</td>
-</tr>
-</table>
-
----
-
-## Open source
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Wallhue](https://github.com/SAKTHIVEL280/wallhue)
-`Kotlin` `Jetpack Compose` `Material 3 Expressive`
-
-Material You wallpaper colors for Google apps on Samsung One UI. No root, nothing in the background.
-
-</td>
-<td width="50%" valign="top">
-
-### [Zpic Launcher](https://sakthivel280.github.io/zpic-launcher/)
-`Kotlin` `Jetpack Compose`
-
-Minimal Android launcher: stock feel, Material You colour, expressive motion, a text-only app list and no ads.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Watch Instead](https://github.com/SAKTHIVEL280/watch-instead)
-`Kotlin` `Android`
-
-Stop doomscrolling: opening Instagram, TikTok or YouTube shows one of your saved motivational videos first.
-
-</td>
-<td width="50%" valign="top">
-
-### [pr-size-coach](https://github.com/SAKTHIVEL280/pr-size-coach)
-`TypeScript` `GitHub Actions`
-
-Flags oversized pull requests and posts a concrete split plan, with optional AI guidance.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [gitblame.ai](https://github.com/SAKTHIVEL280/GitBlame)
-`TypeScript` `CLI`
-
-Explains *why* a line of code exists, from git blame, commit history and PR context.
-
-</td>
-<td width="50%" valign="top">
-
-### [Qwic Wallpaper](https://github.com/SAKTHIVEL280/qwicwallpaper)
-`C#` `Windows`
-
-Lightweight tray app for fast wallpaper cycling with keyboard controls.
-
-</td>
-</tr>
-</table>
-
----
-
-## Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**AI / ML**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logoColor=white)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-1a1a1a?style=flat-square&logoColor=white)
-![Stable Diffusion](https://img.shields.io/badge/Stable%20Diffusion-8B5CF6?style=flat-square&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-
-**Android**
-
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material%203-757575?style=flat-square&logo=materialdesign&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
-
-**Tooling**
-
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Bolt.new](https://img.shields.io/badge/Bolt.new-FF5722?style=flat-square&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable.dev-E91E63?style=flat-square&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
-![Remotion](https://img.shields.io/badge/Remotion-000000?style=flat-square&logoColor=white)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve-FF6B35?style=flat-square&logoColor=white)
-![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=flat-square&logo=google&logoColor=white)
-
----
-
-## Experience
-
-**CGI** &nbsp;`Bengaluru`
-
-**AI Engineer Intern — CertainTi.ai** &nbsp;`Jul 2025 – Oct 2025`
-Production "Agentic Interaction" module. AI-driven Interview Module. Full-stack Python-to-frontend integration. End-to-end model benchmarking.
-
-**AI Developer — MindBridges Consultancy** &nbsp;`Jan 2025 – Apr 2025`
-Virtual try-on system for Thooni.com — custom ComfyUI + Stable Diffusion pipeline. Garment overlay with high realism at scale.
-
----
-
-## Interests
-
-**Rapid Prototyping** &nbsp;·&nbsp; Fast MVPs with zero-waste toolchains, no shortcuts that compound into debt
-
-**Premium UI/UX** &nbsp;·&nbsp; Cinematic, minimal, and never from a template
-
-**AI System Building** &nbsp;·&nbsp; New models, agentic loops, open-source tooling — always hands-on
-
-**Open Source** &nbsp;·&nbsp; If it's useful, it ships publicly
-
-**Video Editing** &nbsp;·&nbsp; DaVinci Resolve — cuts, grades, motion
-
----
-
-## GitHub
-
-<div align="center">
-
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=SAKTHIVEL280&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=79c0ff&text_color=8b949e&rank_icon=github" />
-&nbsp;
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKTHIVEL280&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SAKTHIVEL280&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=ffffff08&ring=79c0ff&fire=ff9900&currStreakLabel=ffffff&sideLabels=8b949e&dates=8b949e" />
-
-</div>
-
----
-
-<div align="center">
-
-`plan → build → test → harden → ship`
-
-**[sakthivel.daeq.in](https://sakthivel.daeq.in)** &nbsp;·&nbsp; **[daeq.in](https://daeq.in)**
-
-</div>
+</details>
