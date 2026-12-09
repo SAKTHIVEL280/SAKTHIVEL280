@@ -1,37 +1,20 @@
-<p align="center">
-  <img src="./profile-motion.svg" width="960" alt="Sakthivel E. · Applied AI Engineer · Prompt, Context, Check">
-</p>
+# Sakthivel E.
+**Applied AI Engineer**
 
-<h2 align="center">I build the system around the prompt.</h2>
+I build the system around the prompt.
 
-<p align="center">
-  <a href="https://sakthivel.daeq.in/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sakthivel-e/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://daeq.in/">Daeq</a>
-</p>
+Agentic AI and developer tooling. Currently interning at CGI, Bengaluru, and finishing my B.E. in CSE (AI & ML).
 
-I’m **Sakthivel E., an Applied AI Engineer** focused on agentic AI and developer tools. I’m currently interning at **CGI, Bengaluru**, and finishing my B.E. in CSE (AI & ML).
+[Portfolio](https://sakthivel.daeq.in/) · [LinkedIn](https://www.linkedin.com/in/sakthivel-e/) · [Daeq](https://daeq.in/)
 
-### How I build with agents
+## Applied AI
 
-| Part of the work | What I do |
-| :-- | :-- |
-| **Prompt engineering** | Define the job, its constraints, and what a good result looks like before the agent writes anything. |
-| **Context management** | Give the agent the right files, examples, and tools for the current step. Keep long-running decisions in project instructions instead of re-explaining them every session. |
-| **Claude Code & skills** | Turn repeated workflows into reusable skills. Keep project guidance separate from task-specific instructions so both stay useful. |
-| **Evaluation** | Check outputs against tests, examples, and edge cases. Make failures visible before shipping. |
+- **Model fundamentals:** Tokens, context windows, parameters, embeddings, training, inference, and when to use fine-tuning.
+- **Model behavior:** Prompt engineering, system prompts, roles and behavior, zero-shot prompting, ReAct, and structured outputs.
+- **Agent systems:** Context and harness engineering, function calling, MCP, and reusable skills in Claude Code. I care about what the agent can see, what it can do, and how I check its work.
 
-### Projects you can inspect
+## Selected work
 
-- **[Skein](https://github.com/SAKTHIVEL280/skein)** · A Gecko browser whose interface can be changed by your own AI agent. The agent edits plain files; Skein validates changes, applies them live, and makes them reversible. [Before/after demo](https://github.com/SAKTHIVEL280/skein#readme) · Linux pre-alpha.
-- **[Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher)** · An Android launcher I built with Kotlin and Jetpack Compose. It has rolling clocks, wallpapers that animate on unlock, and motion you can tune or turn down. [Download v1.9.4](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4)
-- **[Redactify](https://github.com/SAKTHIVEL280/redactify-v2)** · Browser OCR and checksum-based detection for document redaction. [Try it](https://redactify.daeq.in/) · [Look at the tests](https://github.com/SAKTHIVEL280/redactify-v2/blob/master/tests/engine.test.js)
-
-<details>
-<summary>More developer tools</summary>
-
-- [gitblame.ai](https://github.com/SAKTHIVEL280/GitBlame): Trace why a line changed using commit and PR context.
-- [pr-size-coach](https://github.com/SAKTHIVEL280/pr-size-coach): Suggest smaller, reviewable PRs, with a fallback that doesn’t need an LLM.
-- [Groundwork](https://github.com/SAKTHIVEL280/groundwork): Write a project brief before the first line of code.
-
-</details>
+- **[Skein](https://github.com/SAKTHIVEL280/skein):** A Gecko browser that lets an AI agent customize its interface. Changes are validated before they go live and can be rolled back. Linux pre-alpha.
+- **[Zpic Launcher](https://github.com/SAKTHIVEL280/zpic-launcher):** A Kotlin and Jetpack Compose launcher with rolling clocks, motion wallpapers, and adjustable transitions. [v1.9.4](https://github.com/SAKTHIVEL280/zpic-launcher/releases/tag/v1.9.4)
+- **[Redactify](https://github.com/SAKTHIVEL280/redactify-v2):** In-browser document redaction using OCR and checksum-based detection. [Try it](https://redactify.daeq.in/) · [Engine tests](https://github.com/SAKTHIVEL280/redactify-v2/blob/master/tests/engine.test.js)
