@@ -1,6 +1,4 @@
-<h1><img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/817ccad7a110078fbef26fd5bf9850aef5bee824/profile-motion.svg" width="480" alt="Sakthivel E. · AI Engineer"></h1>
-
-**Agentic AI & Developer Tools**
+<h1><img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/be43290c5ef340c4ad2628a16708e6e8d46f3b19/profile-motion.svg" width="100%" alt="Sakthivel E. · AI Engineer · Agentic AI and Developer Tools"></h1>
 
 I build the system around the prompt.
 
