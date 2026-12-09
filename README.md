@@ -2,7 +2,7 @@
 
 **AI Engineer | Agentic AI & Developer Tools**
 
-<img src="./profile-motion.svg" width="370" alt="I build the system around the prompt.">
+<img src="https://raw.githubusercontent.com/SAKTHIVEL280/SAKTHIVEL280/6e4ada74ce08a00157d34484052e35fa9f1fdda6/profile-motion.svg" width="370" alt="I build the system around the prompt.">
 
 Currently interning at CGI, Bengaluru, and finishing my B.E. in CSE (AI & ML).
 
