@@ -1,30 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="146" viewBox="0 0 480 146" role="img" aria-labelledby="title">
   <title id="title">Sakthivel E. · AI Engineer</title>
   <defs>
-    <radialGradient id="wash">
-      <stop stop-color="#56b8a4" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#56b8a4" stop-opacity="0"/>
+    <radialGradient id="light">
+      <stop stop-color="#54b9a6" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#54b9a6" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="card"><rect x="1" y="1" width="478" height="144" rx="16"/></clipPath>
+    <clipPath id="panel"><rect x="1" y="1" width="478" height="144" rx="16"/></clipPath>
+    <clipPath id="name"><rect class="name-window" x="27" y="56" width="264" height="53"/></clipPath>
+    <clipPath id="role"><rect class="role-window" x="27" y="56" width="0" height="53"/></clipPath>
   </defs>
   <style>
-    .card { fill:#f6f9f8; stroke:#dce7e3 }
-    .name { fill:#10241f; font:700 44px system-ui,-apple-system,"Segoe UI",sans-serif; letter-spacing:-1.8px; animation:enter .72s cubic-bezier(.2,.75,.25,1) both }
-    .role { fill:#255f54; font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif; letter-spacing:.4px; animation:enter .62s .24s cubic-bezier(.2,.75,.25,1) both }
-    .wash { animation:drift 9s ease-in-out infinite alternate }
-    @keyframes enter { from { opacity:0; transform:translateY(7px) } to { opacity:1; transform:translateY(0) } }
-    @keyframes drift { from { transform:translateX(-78px) } to { transform:translateX(106px) } }
-    @media (prefers-color-scheme:dark) {
-      .card { fill:#101917; stroke:#263a35 }
-      .name { fill:#ecf6f3 }
-      .role { fill:#a3d7cb }
+    .panel { fill:#f6f9f8; stroke:#dce7e3 }
+    .eyebrow { fill:#346159; font:650 12px system-ui,sans-serif; letter-spacing:1.7px }
+    .type { fill:#10241f; font:650 37px ui-monospace,"Cascadia Code",Consolas,monospace }
+    .name-window { animation:name 10s linear -1.3s infinite }
+    .role-window { animation:role 10s linear -1.3s infinite }
+    .light { animation:drift 11s ease-in-out infinite alternate }
+    @keyframes name {
+      0% { width:0px; animation-timing-function:steps(12,end) }
+      12% { width:264px }
+      40% { width:264px; animation-timing-function:steps(12,end) }
+      48%,100% { width:0px }
     }
-    @media (prefers-reduced-motion:reduce) { .name,.role,.wash { animation:none } }
+    @keyframes role {
+      0%,50% { width:0px; animation-timing-function:steps(11,end) }
+      61% { width:242px }
+      90% { width:242px; animation-timing-function:steps(11,end) }
+      98%,100% { width:0px }
+    }
+    @keyframes drift { from { transform:translateX(-82px) } to { transform:translateX(112px) } }
+    @media (prefers-color-scheme:dark) {
+      .panel { fill:#101917; stroke:#263a35 }
+      .eyebrow { fill:#a3d7cb }
+      .type { fill:#ecf6f3 }
+    }
+    @media (prefers-reduced-motion:reduce) { .name-window,.role-window,.light { animation:none } }
   </style>
-  <rect class="card" x="1" y="1" width="478" height="144" rx="16"/>
-  <g clip-path="url(#card)">
-    <ellipse class="wash" cx="190" cy="44" rx="242" ry="104" fill="url(#wash)"/>
-  </g>
-  <text class="name" x="26" y="71">Sakthivel E.</text>
-  <text class="role" x="28" y="106">AI Engineer</text>
+  <rect class="panel" x="1" y="1" width="478" height="144" rx="16"/>
+  <g clip-path="url(#panel)"><ellipse class="light" cx="210" cy="71" rx="265" ry="120" fill="url(#light)"/></g>
+  <text class="eyebrow" x="28" y="41">SAKTHIVEL E. / AI ENGINEER</text>
+  <text class="type" clip-path="url(#name)" x="27" y="96" textLength="264" lengthAdjust="spacingAndGlyphs">Sakthivel E.</text>
+  <text class="type" clip-path="url(#role)" x="27" y="96" textLength="242" lengthAdjust="spacingAndGlyphs">AI Engineer</text>
 </svg>
